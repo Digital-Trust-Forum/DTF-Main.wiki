@@ -1,11 +1,11 @@
 We are currently in the process of formalizing our governance rules. Here is the currently proposed draft structure:
 
 {| class="wikitable"
-|+DTF Roles
+!colspan="3"|+DTF Roles
 |-
-|Role
-|Description
-|Rights
+|'''Role'''
+|'''Description'''
+|'''Rights'''
 |-
 |Founders
 |The initiators who helped getting DTF off the ground in the first year
