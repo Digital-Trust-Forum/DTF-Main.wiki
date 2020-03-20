@@ -1,7 +1,7 @@
-We are currently in the process of formalizing our governance rules. Here is the currently proposed draft structure:
+We are currently in the process of formalizing our governance rules. Here is the currently proposed org structure:
 
 {| class="wikitable"
-!colspan="3"|DTF Roles
+!colspan="3"|'''DTF Roles'''
 |-
 |'''Role'''
 |'''Description'''
