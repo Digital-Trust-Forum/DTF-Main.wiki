@@ -1,1 +1,1 @@
-Welcome to the DTF-Main wiki!
+This is the main wiki of the [Digital Trust Forum](http://digitaltrustforum.org/) (DTF).
