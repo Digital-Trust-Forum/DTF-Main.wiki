@@ -1,0 +1,31 @@
+We are currently in the process of formalizing our governance rules. Here is the currently proposed draft structure:
+
+{| class="wikitable"
+|+DTF Roles
+|-
+|Role
+|Description
+|Rights
+|-
+|Founders
+|The initiators who helped getting DTF off the ground in the first year
+|Get special mention in some DTF promotions
+|-
+|Partipants
+|Must have made at least one significant contribution(*) towards a DTF deliverable in the last 12 months
+|Have voting rights on key decisions such as elections of the DTF Steering Committee, Work Group chairs, etc.
+|-
+|Strategy Board
+|Helps shaping the general strategic directions of the DTF (bi-annual calls); appointed by request from StC chair
+|
+|-
+|Steering Committee
+|Drives strategy execution on the operational level (e.g. monthly calls). Elected every 2 years by participants
+|Orchestrate the work of the DTF Work Groups
+|-
+|Work Groups
+|Do the actual work
+|Initiate projects. Publish content and results on behalf of DTF.
+|}
+
+(*) Significant contribution: Can be co-authorship of a whitepaper, contribution to an architecture element, participation in an official DTF project, etc. Must be publicly documented.
