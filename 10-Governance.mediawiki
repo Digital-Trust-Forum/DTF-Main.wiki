@@ -11,7 +11,7 @@ We are currently in the process of formalizing our governance rules. Here is the
 |The initiators who helped getting DTF off the ground in the first year
 |Get special mention in some DTF promotions
 |-
-|Partipants
+|Participants
 |Must have made at least one significant contribution(*) towards a DTF deliverable in the last 12 months
 |Have voting rights on key decisions such as elections of the DTF Steering Committee, Work Group chairs, etc.
 |-
