@@ -1,0 +1,3 @@
+The Digital Trust Forum (DTF) fosters trust in digital solutions for physical assets.
+
+DTF brings together manufacturers, OEMs, IT/OT vendors, SDOs and related organization to define executable trust policies that apply to physical assets. DTF is helping to create a market for such solutions by creating awareness, defining reference architectures, and initiating pilot projects and standardization efforts.
