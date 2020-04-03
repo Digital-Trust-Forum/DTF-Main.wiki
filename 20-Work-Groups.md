@@ -1,8 +1,10 @@
-There are currently 4 proposed work groups:
-* DTF Marketing
-* DTF Reference Architecture
-* DTF Trust Policy Library
-* DTF Co-Innovation Projects
+These are the currently proposed work groups:
+* Marketing WG
+* Legal WG
+* Technology WG
+- Reference Architecture1
+* Trust Policy WG
+* Co-Innovation Project WG
 
 For each, we are currently working on resources and WG charter.
 Stay tuned!
