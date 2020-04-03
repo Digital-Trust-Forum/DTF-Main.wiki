@@ -1,7 +1,9 @@
 These are the currently proposed work groups:
 * Marketing WG
 * Legal WG
-* Technology WG: Reference Architecture, etc.
+* Technology WG
+    - Reference Architecture
+    - etc.
 * Trust Policy WG
 * Co-Innovation Project WG
 
