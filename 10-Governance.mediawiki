@@ -1,4 +1,4 @@
-We are currently in the process of formalizing our governance rules. Here is the currently proposed org structure:
+The DTF is defining the following formal roles:
 
 {| class="wikitable"
 !colspan="3"|'''DTF Roles'''
@@ -14,6 +14,18 @@ We are currently in the process of formalizing our governance rules. Here is the
 |Participants
 |Must have made at least one significant contribution(*) towards a DTF deliverable in the last 12 months
 |Have voting rights on key decisions such as elections of the DTF Steering Committee, Work Group chairs, etc.
+|}
+
+(*) Significant contribution: Can be co-authorship of a whitepaper, contribution to an architecture element, participation in an official DTF project, etc. Must be publicly documented.
+
+The DTF is defining the following structural organization elements:
+
+{| class="wikitable"
+!colspan="3"|'''DTF Roles'''
+|-
+|'''Role'''
+|'''Description'''
+|'''Rights'''
 |-
 |Strategy Board
 |Helps shaping the general strategic directions of the DTF (bi-annual calls); appointed by request from StC chair
@@ -26,6 +38,8 @@ We are currently in the process of formalizing our governance rules. Here is the
 |Work Groups
 |Do the actual work
 |Initiate projects. Publish content and results on behalf of DTF.
+|-
+|Task Groups
+|In case a Work Group is reaching a level of complexity where sub-groups are required, the WG can elect to set up Task Groups.
+|In principle, TGs have the rights as WGs. However, they should follow guidance given by WG leadership on content directions, etc.
 |}
-
-(*) Significant contribution: Can be co-authorship of a whitepaper, contribution to an architecture element, participation in an official DTF project, etc. Must be publicly documented.
