@@ -5,6 +5,7 @@ These are the currently proposed work groups:
     - Reference Architecture
     - etc.
 * Trust Policy WG
+  - Trustworthy AI TG
 * Vertical WG
     - Trusted Medical Devices TG
 * Co-Innovation Project WG
