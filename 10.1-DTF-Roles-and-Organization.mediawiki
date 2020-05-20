@@ -8,12 +8,12 @@ The DTF is defining the following formal roles:
 |'''Rights'''
 |-
 |Founders
-|The initiators who helped getting DTF off the ground in the first year
-|Get special mention in some DTF promotions
+|The initiators (companies or organizations) who helped getting DTF off the ground in the first year
+|Get special mention in some DTF promotions. Have unlimited participant rights.
 |-
 |Participants
 |Must have made at least one significant contribution(*) towards a DTF deliverable in the last 12 months
-|Have voting rights on key decisions such as elections of the DTF Steering Committee, Work Group chairs, etc.
+|Have voting rights on key decisions such as elections of the DTF Steering Committee, Work Group chairs, etc. 
 |}
 
 (*) Significant contribution: Can be co-authorship of a whitepaper, contribution to an architecture element, participation in an official DTF project, etc. Must be publicly documented.
