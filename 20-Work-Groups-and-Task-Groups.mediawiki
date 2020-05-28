@@ -56,7 +56,7 @@ These are the currently proposed work groups (WG) with subordinated task groups 
 |
 |-
 |Link
-|[[https://github.com/Digital-Trust-Forum/DTF-Main/wiki/30.1-Secure-OTA-Challenge]]
+|[[30.1 Secure OTA Challenge]]
 |
 |-
 |Project II
