@@ -27,7 +27,11 @@ The DTF is defining the following structural organization elements:
 |'''Description'''
 |'''Rights'''
 |-
-|Strategy Board
+|Ecosystem Roundtable
+|Share emerging trends from the standardization, open source and alliances perspective as guidance for DTF Strategy
+|
+|-
+|Strategy Committee
 |Helps shaping the general strategic directions of the DTF (bi-annual calls); appointed by request from StC chair
 |
 |-
