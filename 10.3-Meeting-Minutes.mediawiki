@@ -1,0 +1,35 @@
+Follow up the latest results of all DTF Meetings here:
+
+'''Meeting Minutes Ecosystem Roundtable'''
+{| class="wikitable"
+|-
+|Date
+|Meeting Summary
+|-
+|2020/06/29
+|Coming soon
+|}
+
+
+
+'''Meeting Minutes Strategy Committee'''
+{| class="wikitable"
+|-
+|Date
+|Meeting Summary
+|-
+|2020/xx/xx
+|Coming soon
+|}
+
+
+
+'''Meeting Minutes Steering Committee'''
+{| class="wikitable"
+|-
+|Date
+|Meeting Summary
+|-
+|2020/07/06
+|Coming soon
+|}
