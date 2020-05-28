@@ -1,0 +1,117 @@
+These are the currently proposed work groups (WG) with subordinated task groups (TG):
+
+'''General & Administration'''
+{| class="wikitable"
+|-
+|
+|'''Legal TG'''
+|'''Liaison TG'''
+|'''Marketing TG'''
+|-
+|Chair/Co-Chair
+|TBD
+|TBD
+|TBD
+|-
+|Link
+|Coming soon
+|Coming soon
+|Coming soon
+|}
+<br/>
+
+''' Digital Trust Infrastructure WG'''
+<br> Work Group Lead: Anoop Nannra, AWS
+<br> Work Group Co-Lead: TBD <br/>
+
+{| class="wikitable"
+|-
+|
+|'''Trust Policy Library/Market Place'''
+|'''Trust Policy Management Systems (Reference Architecture, etc.)'''
+|-
+|Chair/Co-Chair
+|TBD
+|TBD
+|-
+|Link
+|Coming soon
+|Coming soon
+|}
+
+<br/>
+''' Trusted Cloud and AIoT WG'''
+{| class="wikitable"
+|-
+|
+|'''Challenges/Testbeds'''
+|'''Key liaisons: GAIA-X
+|-
+|Project I
+|Secure OTA
+|
+|-
+|Chair/Co-Chair
+|TBD
+|
+|-
+|Link
+|[[https://github.com/Digital-Trust-Forum/DTF-Main/wiki/30.1-Secure-OTA-Challenge]]
+|
+|-
+|Project II
+|
+|TBD
+|-
+|Chair/Co-Chair
+|
+|TBD
+|-
+|Link
+|
+|Coming soon
+|}
+
+<br/>
+''' Trusted Manufacturing WG'''
+<br> Work Group Lead: Michael Voeth, Bosch
+<br> Work Group Co-Lead: TBD <br/>
+
+{| class="wikitable"
+|-
+|
+|'''TBD'''
+|'''TBD'''
+|-
+|Chair/Co-Chair
+|TBD
+|TBD
+|-
+|Link
+|Coming soon
+|Coming soon
+|}
+
+<br/>
+''' Trusted Products WG'''
+<br> Work Group Lead: TBD
+<br> Work Group Co-Lead: TBD <br/>
+
+{| class="wikitable"
+|-
+|
+|'''Medical TG'''
+|'''TBD'''
+|-
+|Chair/Co-Chair
+|TBD
+|TBD
+|-
+|Link
+|Coming soon
+|Coming soon
+|}
+
+<br/>
+For each, we are currently working on resources and WG charter.
+Stay tuned!
