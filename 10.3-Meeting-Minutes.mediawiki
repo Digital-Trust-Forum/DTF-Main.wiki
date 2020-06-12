@@ -6,8 +6,28 @@ Follow up the latest results of all DTF Meetings here:
 |Date
 |Meeting Summary
 |-
-|2020/06/29
-|Coming soon
+|2020/05/25
+|The following has been confirmed during the open participant call from May 25th, 2020 with unanimous consent:
+*Organizational setup 
+**DTF is hosted by Ferdinand-Steinbeis-Institut (German non-profit)
+**DTF will be an independently branded and self-managed organization
+**DTF has the right to spin off from Steinbeis at any point in time and become an independent organization
+**No member fee – funding via dedicated projects in different WGs: 10% admin cost, 10% contribution to DTF marketing, 80% project execution
+
+*Management
+**Foundation of 3 committees confirmed
+**Strategy Committee/Roundtable: Helps identifying strategic options for the DTF
+**Steering Committee: Drives strategy execution on the operational level
+**Ecosystem Roundtable: Share emerging trends from the standardization, open source and alliances perspective as guidance for DTF strategy
+
+*Steering Committee election
+**Confirmation of the following organizations for the DTF SteCo: Bosch, BSI (Federal Office for Information Security, Germany), Dassault Systemes, Dell, EU Commission, ENISA (European Union Agency for Cybersecurity), TÜV SÜD
+**Agreement that at least 3 industrial StCo members should be added
+
+*Work Groups
+**Confirmation of the following top-level Working Groups: Trusted Manufacturing WG, Trusted Products WG, Trusted Cloud and AIoT WG, Digital Trust Infrastructure WG 
+
+Next participant call: Q3 2020 
 |}
 
 
