@@ -1,6 +1,6 @@
 Follow up the latest results of all DTF Meetings here:
 
-'''Meeting Minutes: Participant Call'''
+'''Meeting Minutes: Participant Calls'''
 {| class="wikitable"
 |-
 |Date
