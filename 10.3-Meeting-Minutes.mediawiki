@@ -1,6 +1,6 @@
 Follow up the latest results of all DTF Meetings here:
 
-'''Meeting Minutes Ecosystem Roundtable'''
+'''Meeting Minutes: Participant Call'''
 {| class="wikitable"
 |-
 |Date
