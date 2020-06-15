@@ -1,117 +1,13 @@
-These are the currently proposed work groups (WG) with subordinated task groups (TG):
+New DTF Work Group Structure Released 
 
-'''General & Administration'''
-{| class="wikitable"
-|-
-|
-|'''Legal TG'''
-|'''Liaison TG'''
-|'''Marketing TG'''
-|-
-|Chair/Co-Chair
-|TBD
-|TBD
-|TBD
-|-
-|Link
-|Coming soon
-|Coming soon
-|Coming soon
-|}
-<br/>
+The Digital Trust Forum (DTF) is today announcing its new Work Group structure. The DTF Work Groups (WGs) are designed to allow DTF participants addressing the key challenges of enabling trust in the following areas:
+*Trusted Manufacturing WG: The goal of this WG is to become an EU-wide recognized and accepted enabler of trust between manufacturing operators and their suppliers, with an initial focus on the security in production. The WG will provide good practices, tools and frameworks for efficient and holistic management of trust enablement.
 
-''' Digital Trust Infrastructure WG'''
-<br> Work Group Lead: Anoop Nannra, AWS
-<br> Work Group Co-Lead: TBD <br/>
+*Trusted Products WG: The goal of this WG is to enable development of digital trust policy management for smart, connected products. This approach should allow to digitalize existing and future laws and regulations for automatic processing and compliance reporting by use of Trust Policy Management Systems (TPMS).
 
-{| class="wikitable"
-|-
-|
-|'''Trust Policy Library/Market Place'''
-|'''Trust Policy Management Systems (Reference Architecture, etc.)'''
-|-
-|Chair/Co-Chair
-|TBD
-|TBD
-|-
-|Link
-|Coming soon
-|Coming soon
-|}
+*Trusted Cloud and AIoT WG: This WG will develop trust policy management strategies for all elements of a smart, connected product – including sensors, EDGE, IoT, AI, OTA, LAN, WAN, IaaS, PaaS and SaaS.
 
-<br/>
-''' Trusted Cloud and AIoT WG'''
-{| class="wikitable"
-|-
-|
-|'''Challenges/Testbeds'''
-|'''Key liaisons: GAIA-X
-|-
-|Project I
-|Secure OTA
-|
-|-
-|Chair/Co-Chair
-|TBD
-|
-|-
-|Link
-|[[30.1 Secure OTA Challenge]]
-|
-|-
-|Project II
-|
-|TBD
-|-
-|Chair/Co-Chair
-|
-|TBD
-|-
-|Link
-|
-|Coming soon
-|}
+*Digital Trust Infrastructure WG: This WG will utilize digital infrastructure such as DLTs, SSIs and DBOM to provide the infrastructure required for building Trust Policy Management Systems (TPMS).
 
-<br/>
-''' Trusted Manufacturing WG'''
-<br> Work Group Lead: Michael Voeth, Bosch
-<br> Work Group Co-Lead: TBD <br/>
 
-{| class="wikitable"
-|-
-|
-|'''TBD'''
-|'''TBD'''
-|-
-|Chair/Co-Chair
-|TBD
-|TBD
-|-
-|Link
-|Coming soon
-|Coming soon
-|}
-
-<br/>
-''' Trusted Products WG'''
-<br> Work Group Lead: TBD
-<br> Work Group Co-Lead: TBD <br/>
-
-{| class="wikitable"
-|-
-|
-|'''Medical TG'''
-|'''TBD'''
-|-
-|Chair/Co-Chair
-|TBD
-|TBD
-|-
-|Link
-|Coming soon
-|Coming soon
-|}
-
-<br/>
-For each, we are currently working on resources and WG charter.
-Stay tuned!
+DTF is an open organization and welcomes new participants to get engaged in these Work Groups. Please contact us if you would like to get engaged - your contributions are very welcome! 
