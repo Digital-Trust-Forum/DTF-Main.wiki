@@ -7,5 +7,5 @@ In this repo, we are working on
 
 Please note that DTF projects are executed independently and thus maintain their individual repos. See details [HERE](https://github.com/Digital-Trust-Forum/DTF-Main/wiki/10.3-Project-Execution-and-Standardization).
 
-Contact us [here](http://digitaltrustforum.org/contact.html) if you want to get involved - thank you!
+Contact us at general@digitaltrustforum.org if you want to get involved - thank you!
 
